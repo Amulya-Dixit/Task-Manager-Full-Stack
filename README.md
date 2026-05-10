@@ -39,7 +39,4 @@ Paste email and password into the login form or click one of demo buttons under 
 `mark@mail.com`  password: `112233`
   
   
-## Inspiration
-https://github.com/sambaf/NHSystem  
-https://github.com/springframeworkguru/springbootwebapp  
-https://github.com/gustavoponce7/spring-login 
+
